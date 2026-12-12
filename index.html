@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KOLD ATELIER — Winter '26 Heavyweight Hoodies &amp; Aesthetic Outerwear</title>
+  <meta name="description" content="KOLD ATELIER Winter '26 Drop. Sculptural 520 GSM heavyweight hoodies, architectural down puffers, and brushed alpaca knitwear engineered for sub-zero aesthetics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-brand"><span>KOLD ATELIER</span></div>
+    <div class="preloader-progress-wrap">
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill" id="preloaderFill"></div>
+      </div>
+      <div class="preloader-count" id="preloaderCount">LOADING WINTER DROP '26 — 0%</div>
+    </div>
+  </div>
+
+  <!-- Custom Magnetic Cursor (Desktop) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement">
+    <span class="badge-ice">DROP 04 LIVE</span>
+    <span>WINTER '26 HEAVYWEIGHT COLLECTION — USE CODE <strong>WINTER20</strong> FOR 20% OFF</span>
+  </div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" data-cursor="HOME">
+        <span class="brand-wordmark">KOLD</span>
+        <span class="brand-sub">ATELIER / W'26</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#hoodie-stage" class="nav-link is-active">Trending Hoodies</a>
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#lookbook" class="nav-link">Lookbook</a>
+        <a href="#craftsmanship" class="nav-link">Craftsmanship</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="currency-toggle" id="currencyToggle" title="Switch Currency" data-cursor="FX">
+          <span id="currencyCode">INR ₹</span>
+        </button>
+
+        <button class="icon-btn" id="openSearchBtn" aria-label="Search Products" data-cursor="FIND">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="openWishlistBtn" aria-label="Open Wishlist" data-cursor="SAVED">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="icon-badge is-empty" id="wishlistBadge">0</span>
+        </button>
+
+        <button class="icon-btn" id="openCartBtn" aria-label="Open Shopping Bag" data-cursor="BAG">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="icon-badge is-empty" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/images/hero-winter.jpg" alt="Model wearing KOLD ATELIER heavyweight charcoal hoodie and wool coat in snowy minimalist architecture" id="heroBgImg" />
+      </div>
+      <div class="hero-overlay"></div>
+      <canvas id="frost-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-content">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            <span>WINTER '26 ARCHIVE • 520 GSM HEAVYWEIGHT</span>
+          </div>
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">Sculpted</span></span>
+            <span class="line-mask"><span class="line-inner">For <span class="serif-italic">Sub-Zero</span></span></span>
+            <span class="line-mask"><span class="line-inner">Silhouettes.</span></span>
+          </h1>
+          <p class="hero-subtitle">
+            Architectural boxy hoodies, acid-washed French terry, and thermal down outerwear crafted for quiet winter luxury and effortless movement.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#hoodie-stage" class="btn btn-primary" data-cursor="STAGE">
+              <span>Explore Trending Hoodies</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#collection" class="btn btn-glass" data-cursor="SHOP">
+              <span>Shop Winter Drop</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Featured Drop Card -->
+        <div class="hero-spotlight" data-cursor="VIEW">
+          <div class="hero-spotlight-thumb">
+            <img src="assets/images/hoodie-cream.jpg" alt="Oat Milk Sherpa Half-Zip Hoodie" />
+          </div>
+          <div class="hero-spotlight-meta">
+            <span class="hero-spotlight-tag">MOST SAVED • #01</span>
+            <span class="hero-spotlight-name">Oat Sherpa Half-Zip</span>
+            <div class="hero-spotlight-bottom">
+              <span class="hero-spotlight-price" data-price-inr="6490">₹6,490</span>
+              <button class="hero-spotlight-btn" id="heroQuickViewBtn">Inspect</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>520 GSM LOOPBACK TERRY</span><span class="marquee-sep">✦</span>
+          <span>ACID-WASHED BOXY FIT</span><span class="marquee-sep">✦</span>
+          <span>-18°C THERMAL INSULATION</span><span class="marquee-sep">✦</span>
+          <span>DOUBLE-LINED STRUCTURED HOOD</span><span class="marquee-sep">✦</span>
+          <span>BRUSHED ALPACA KNITS</span><span class="marquee-sep">✦</span>
+          <span>FREE EXPRESS DISPATCH</span><span class="marquee-sep">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span>520 GSM LOOPBACK TERRY</span><span class="marquee-sep">✦</span>
+          <span>ACID-WASHED BOXY FIT</span><span class="marquee-sep">✦</span>
+          <span>-18°C THERMAL INSULATION</span><span class="marquee-sep">✦</span>
+          <span>DOUBLE-LINED STRUCTURED HOOD</span><span class="marquee-sep">✦</span>
+          <span>BRUSHED ALPACA KNITS</span><span class="marquee-sep">✦</span>
+          <span>FREE EXPRESS DISPATCH</span><span class="marquee-sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 1: TRENDING HOODIES 3D KINETIC ANIMATION STAGE -->
+    <section class="section hoodie-stage-section" id="hoodie-stage">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">01 / INTERACTIVE MOTION LAB</span>
+            <h2 class="section-title">Trending Hoodies <span class="serif-italic">in Motion</span></h2>
+          </div>
+          <p class="section-desc">
+            Move your cursor across the 3D stage to inspect the drape, heavyweight texture, and architectural stitching of our viral Winter '26 hoodies.
+          </p>
+        </div>
+
+        <div class="hoodie-stage-grid">
+          <!-- Left: 3D Interactive Hoodie Stage -->
+          <div class="kinetic-stage reveal-up" id="kineticStage" data-cursor="3D TILT">
+            <div class="stage-grid-lines"></div>
+            <div class="stage-aura" id="stageAura"></div>
+            <div class="stage-ring"></div>
+
+            <div class="stage-hud">
+              <span class="stage-pill"><span class="pulse-dot"></span> LIVE 3D DRAPE VIEW</span>
+              <span class="stage-pill" id="stageWeightBadge">520 GSM • BOXY</span>
+            </div>
+
+            <div class="stage-hoodie-wrap" id="stageHoodieWrap">
+              <div class="stage-hoodie-float" id="stageHoodieFloat">
+                <img src="assets/images/hoodie-sage.jpg" alt="Trending Heavyweight Hoodie" class="stage-hoodie-img" id="stageHoodieImg" />
+              </div>
+
+              <!-- Interactive Spec Hotspots -->
+              <div class="hotspot is-active" style="top: 22%; left: 52%;" data-hotspot="0">
+                <button class="hotspot-dot" aria-label="Structured Hood Detail"></button>
+                <div class="hotspot-card">
+                  <strong id="hsTitle0">Double-Lined Hood</strong>
+                  <span id="hsDesc0">1040 GSM combined crown • No drawstrings</span>
+                </div>
+              </div>
+
+              <div class="hotspot hotspot-left" style="top: 46%; left: 74%;" data-hotspot="1">
+                <button class="hotspot-dot" aria-label="Drop Shoulder Sleeve"></button>
+                <div class="hotspot-card">
+                  <strong id="hsTitle1">Architectural Drop-Shoulder</strong>
+                  <span id="hsDesc1">Relaxed boxy drape • Reinforced seams</span>
+                </div>
+              </div>
+
+              <div class="hotspot" style="top: 72%; left: 38%;" data-hotspot="2">
+                <button class="hotspot-dot" aria-label="Hem and Fleece Detail"></button>
+                <div class="hotspot-card">
+                  <strong id="hsTitle2">Heavy Ribbed Waistband</strong>
+                  <span id="hsDesc2">Enzyme-washed organic cotton fleece</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-floor-shadow"></div>
+
+            <div class="stage-controls-bottom">
+              <button class="stage-motion-btn" id="toggleLevitateBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                <span id="levitateLabel">Pause Float</span>
+              </button>
+              <button class="stage-motion-btn" id="zoomStageBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                <span>Inspect Fabric</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Hoodie Switcher & Specs -->
+          <div class="stage-details reveal-up">
+            <div>
+              <span class="section-kicker" id="stageEditionTag">TRENDING DROP #01</span>
+              <h3 class="stage-product-title" id="stageTitle">Onyx Washed Boxy Hoodie</h3>
+            </div>
+
+            <div class="stage-price-row">
+              <span class="stage-price" id="stagePrice">₹5,890</span>
+              <span class="stage-rating-pill" id="stageStock">IN STOCK • SHIPS TODAY</span>
+            </div>
+
+            <p style="color: var(--ink-secondary); font-size: 0.95rem;" id="stageDescription">
+              Cut from custom-milled 520 GSM heavyweight loopback cotton with a sun-faded charcoal mineral wash, dropped shoulders, and zero-sag structured hood.
+            </p>
+
+            <!-- Colorway / Trending Hoodie Selector -->
+            <div>
+              <span class="spec-box-label" style="margin-bottom: 10px;">SELECT TRENDING SILHOUETTE</span>
+              <div class="stage-hoodie-tabs" id="stageHoodieTabs"></div>
+            </div>
+
+            <!-- Specs Grid -->
+            <div class="stage-specs-grid">
+              <div class="spec-box">
+                <span class="spec-box-label">FABRIC WEIGHT</span>
+                <span class="spec-box-val" id="stageGsmVal">520 GSM</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-box-label">THERMAL RATING</span>
+                <span class="spec-box-val" id="stageTempVal">Down to -8°C</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-box-label">SILHOUETTE</span>
+                <span class="spec-box-val" id="stageFitVal">Oversized Boxy</span>
+              </div>
+            </div>
+
+            <!-- Size Picker -->
+            <div class="size-selector-row">
+              <span class="spec-box-label">SELECT SIZE</span>
+              <div class="size-pills" id="stageSizePills">
+                <button class="size-pill" data-size="S">S</button>
+                <button class="size-pill is-active" data-size="M">M</button>
+                <button class="size-pill" data-size="L">L</button>
+                <button class="size-pill" data-size="XL">XL</button>
+              </div>
+            </div>
+
+            <div class="stage-cta-group">
+              <button class="btn btn-dark" id="stageAddToBagBtn" data-cursor="ADD">
+                <span>Add to Bag</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+              </button>
+              <button class="btn btn-outline" id="stageWishlistBtn" aria-label="Save to Wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FULL WINTER COLLECTION CATALOG -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">02 / CURATED ARCHIVE</span>
+            <h2 class="section-title">Winter '26 <span class="serif-italic">Collection</span></h2>
+          </div>
+          <p class="section-desc">
+            Hover any garment for instant quick-size dispatch or click to inspect full weave details and fit telemetry.
+          </p>
+        </div>
+
+        <!-- Filter & Sort Toolbar -->
+        <div class="catalog-toolbar reveal-up">
+          <div class="filter-pills" id="categoryFilters">
+            <button class="filter-pill is-active" data-category="all">All Drops</button>
+            <button class="filter-pill" data-category="hoodies">Trending Hoodies</button>
+            <button class="filter-pill" data-category="outerwear">Puffers &amp; Coats</button>
+            <button class="filter-pill" data-category="knitwear">Alpaca Knitwear</button>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="inline-search">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input type="text" id="catalogSearchInput" placeholder="Filter by color, GSM..." aria-label="Filter collection" />
+            </div>
+
+            <select class="sort-select" id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Trending</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="gsm-desc">Weight: Heaviest GSM</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: NORDIC LOOKBOOK EDITORIAL -->
+    <section class="section lookbook-section" id="lookbook">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">03 / COPENHAGEN EDITORIAL</span>
+            <h2 class="section-title">Winter Layering <span class="serif-italic">Lookbook</span></h2>
+          </div>
+          <p class="section-desc">
+            Monochrome textures built to stack. Pair heavyweight fleece under sculpted matte down shells for effortless cold-weather proportion.
+          </p>
+        </div>
+
+        <div class="lookbook-grid">
+          <div class="lookbook-feature reveal-up" data-cursor="LOOK 01">
+            <img src="assets/images/lookbook-courtyard.jpg" alt="Two models wearing KOLD winter layered hoodies and puffers in snowy gallery courtyard" />
+            <div class="lookbook-feature-overlay">
+              <span class="hero-spotlight-tag" style="margin-bottom: 8px;">LOOK 01 &amp; 02 — GALLERY COURTYARD</span>
+              <h3 style="font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 500; margin-bottom: 10px;">
+                Tonal Snow Layering
+              </h3>
+              <p style="color: rgba(244,242,238,0.78); max-width: 440px; font-size: 0.92rem; margin-bottom: 18px;">
+                Featuring the Oat Sherpa Half-Zip layered beneath our Obsidian Sculpted Down Puffer and Merino Ribbed Beanie.
+              </p>
+              <div>
+                <button class="btn btn-primary" id="shopLookBtn" data-cursor="ADD SET">Shop Full Look</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lookbook-side reveal-up">
+            <div class="lookbook-card">
+              <div class="lookbook-card-img">
+                <img src="assets/images/lookbook-courtyard.jpg" alt="Architectural Matte Black Down Puffer" style="object-position: center 22%;" />
+              </div>
+              <div>
+                <span class="lookbook-card-tag">OUTER SHELL • -18°C</span>
+                <h3>Obsidian Down Puffer</h3>
+                <p>700-fill ethical goose down encased in matte windproof ripstop nylon with a high storm collar.</p>
+                <button class="btn btn-glass" style="padding: 9px 18px; font-size: 0.78rem;" data-quickview="5">Inspect Piece</button>
+              </div>
+            </div>
+
+            <div class="lookbook-card">
+              <div class="lookbook-card-img">
+                <img src="assets/images/hoodie-glacier.jpg" alt="Glacier Ice-Blue Full-Zip Hoodie" />
+              </div>
+              <div>
+                <span class="lookbook-card-tag">MID LAYER • 540 GSM</span>
+                <h3>Glacier Two-Way Zip Hoodie</h3>
+                <p>Brushed ice-blue heavyweight fleece with custom two-way Riri metal zipper for dynamic styling.</p>
+                <button class="btn btn-glass" style="padding: 9px 18px; font-size: 0.78rem;" data-quickview="3">Inspect Piece</button>
+              </div>
+            </div>
+
+            <div class="lookbook-card">
+              <div class="lookbook-card-img">
+                <img src="assets/images/knit-oatmeal.jpg" alt="Oatmeal Alpaca Knit Sweater & Beanie" />
+              </div>
+              <div>
+                <span class="lookbook-card-tag">KNITWEAR • ALPACA</span>
+                <h3>Heather Alpaca Knit Set</h3>
+                <p>Cloud-soft brushed Peruvian alpaca &amp; merino wool knit paired with a matching heavyweight fisherman beanie.</p>
+                <button class="btn btn-glass" style="padding: 9px 18px; font-size: 0.78rem;" data-quickview="6">Inspect Piece</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: THERMAL CRAFTSMANSHIP & ANIMATED METRICS -->
+    <section class="section" id="craftsmanship">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">04 / TEXTILE ENGINEERING</span>
+            <h2 class="section-title">Built Beyond <span class="serif-italic">Fast Fashion</span></h2>
+          </div>
+          <p class="section-desc">
+            Every hoodie undergoes enzyme mineral washing, pre-shrunk steam setting, and triple-needle flatlock reinforcement.
+          </p>
+        </div>
+
+        <div class="craft-grid reveal-up" id="statsContainer">
+          <div class="stat-card">
+            <span class="stat-label">HEAVYWEIGHT DENSITY</span>
+            <div class="stat-number"><span class="counter" data-target="540">0</span> GSM</div>
+            <p class="stat-desc">Twice the cotton density of standard retail hoodies for sculptural drape.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">COLD PROTECTION</span>
+            <div class="stat-number">-<span class="counter" data-target="18">0</span>°C</div>
+            <p class="stat-desc">Lab-tested sub-zero wind &amp; thermal retention across our puffer &amp; fleece system.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">COMBED ORGANIC COTTON</span>
+            <div class="stat-number"><span class="counter" data-target="100">0</span>%</div>
+            <p class="stat-desc">Long-staple GOTS-certified yarns that resist pilling after 100+ washes.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">DISPATCH GUARANTEE</span>
+            <div class="stat-number"><span class="counter" data-target="24">0</span> HR</div>
+            <p class="stat-desc">Priority air-dispatched from our climate-controlled studio warehouse.</p>
+          </div>
+        </div>
+
+        <div class="layers-accordion reveal-up">
+          <div class="layer-card">
+            <span class="layer-step">LAYER 01 / EXTERIOR</span>
+            <h3>Mineral Acid-Wash Finish</h3>
+            <p>Each garment is individually tumbled with natural pumice enzymes to achieve subtle vintage highs and lows along the seams without weakening fibers.</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">LAYER 02 / CORE</span>
+            <h3>520+ GSM French Terry</h3>
+            <p>Tightly knitted outer face blocks icy wind gusts while keeping an architectural boxy silhouette that never collapses at the shoulders.</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">LAYER 03 / INTERIOR</span>
+            <h3>Cloud-Brushed Thermal Loft</h3>
+            <p>Micro-sheared interior loops trap warm air pockets close to the body while remaining breathable indoors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PRIVATE DROP NEWSLETTER -->
+    <section class="section newsletter-section" style="padding-top: 64px; padding-bottom: 64px;">
+      <div class="container">
+        <div class="newsletter-box reveal-up">
+          <div>
+            <span class="section-kicker" style="color: var(--accent-ice);">EARLY ACCESS • DROP 05</span>
+            <h2 class="section-title" style="font-size: clamp(2rem, 3.6vw, 3rem); margin-bottom: 12px;">
+              Join the <span class="serif-italic">Winter Archive</span>
+            </h2>
+            <p style="color: var(--ink-on-dark-muted); max-width: 460px;">
+              Receive private access codes 24 hours before public hoodie restocks, plus an instant <strong>WINTER20</strong> welcome privilege.
+            </p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" required placeholder="Enter your email address..." aria-label="Email address" />
+            <button type="submit" class="btn btn-primary" style="padding: 12px 24px;">Unlock Access</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 14px;">
+            <span class="brand-wordmark">KOLD</span>
+            <span class="brand-sub" style="color: var(--ink-on-dark-muted);">ATELIER</span>
+          </div>
+          <p style="color: var(--ink-on-dark-muted); font-size: 0.9rem; max-width: 300px;">
+            Architectural winter garments &amp; heavyweight fleece essentials crafted for cold-weather minimalists.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">COLLECTIONS</h4>
+          <ul class="footer-links">
+            <li><a href="#hoodie-stage">Trending Hoodies</a></li>
+            <li><a href="#collection">520 GSM Fleece</a></li>
+            <li><a href="#lookbook">Thermal Puffers</a></li>
+            <li><a href="#collection">Alpaca Knitwear</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">CLIENT SERVICES</h4>
+          <ul class="footer-links">
+            <li><a href="#craftsmanship">Fabric &amp; Care Guide</a></li>
+            <li><a href="#collection">Size &amp; Boxy Fit Telemetry</a></li>
+            <li><a href="#top">Express Shipping &amp; Returns</a></li>
+            <li><a href="#top">Track Your Drop</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">STUDIO</h4>
+          <ul class="footer-links">
+            <li><a href="#top">Copenhagen / New Delhi</a></li>
+            <li><a href="#top">Instagram @kold.atelier</a></li>
+            <li><a href="#top">Editorial Lookbook</a></li>
+            <li><a href="#top">Sustainability Report</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 KOLD ATELIER. All Rights Reserved.</span>
+        <button class="btn btn-glass" style="padding: 8px 18px; font-size: 0.78rem;" id="backToTopBtn">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DRAWER BACKDROP -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- SHOPPING BAG DRAWER -->
+  <aside class="side-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h3 class="drawer-title">Your Bag (<span id="drawerCartCount">0</span>)</h3>
+      <button class="icon-btn" id="closeCartBtn" aria-label="Close Bag">✕</button>
+    </div>
+
+    <div class="shipping-progress-box">
+      <p class="shipping-text" id="shippingProgressText">Add items worth ₹4,999 for complimentary express shipping.</p>
+      <div class="shipping-bar">
+        <div class="shipping-bar-fill" id="shippingBarFill"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="PROMO CODE (TRY WINTER20)" />
+        <button id="applyPromoBtn">Apply</button>
+      </div>
+      <div class="summary-line">
+        <span>Subtotal</span>
+        <span class="mono" id="cartSubtotal">₹0</span>
+      </div>
+      <div class="summary-line" id="discountRow" style="display: none; color: var(--accent-success);">
+        <span>WINTER20 (20% Off)</span>
+        <span class="mono" id="cartDiscount">-₹0</span>
+      </div>
+      <div class="summary-line summary-total">
+        <span>Estimated Total</span>
+        <span class="mono" id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-dark" id="checkoutBtn" style="width: 100%; margin-top: 4px;">
+        Proceed to Checkout →
+      </button>
+    </div>
+  </aside>
+
+  <!-- WISHLIST DRAWER -->
+  <aside class="side-drawer" id="wishlistDrawer" aria-label="Saved Items">
+    <div class="drawer-header">
+      <h3 class="drawer-title">Saved Pieces</h3>
+      <button class="icon-btn" id="closeWishlistBtn" aria-label="Close Wishlist">✕</button>
+    </div>
+    <div class="drawer-body" id="wishlistContainer"></div>
+  </aside>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="modal-shell" id="quickViewModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeQuickViewBtn" aria-label="Close Modal">✕</button>
+      <div class="quickview-grid" id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT CONFIRMATION MODAL -->
+  <div class="modal-shell" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card" style="max-width: 520px; padding: 36px; text-align: center;">
+      <button class="modal-close" id="closeCheckoutBtn" aria-label="Close Checkout">✕</button>
+      <div style="width: 64px; height: 64px; margin: 0 auto 18px; border-radius: 50%; background: rgba(62,142,99,0.14); color: var(--accent-success); display: flex; align-items: center; justify-content: center; font-size: 1.8rem;">
+        ✓
+      </div>
+      <span class="section-kicker" style="justify-content: center;">ORDER CONFIRMED • #KLD-2026</span>
+      <h3 style="font-family: var(--font-display); font-size: 2.2rem; margin: 8px 0 12px;">Prepared for Dispatch</h3>
+      <p style="color: var(--ink-secondary); font-size: 0.94rem; margin-bottom: 22px;" id="checkoutSummaryMsg">
+        Your KOLD ATELIER Winter '26 package is queued for priority 24-hour dispatch.
+      </p>
+      <button class="btn btn-dark" id="finishCheckoutBtn" style="width: 100%;">Continue Exploring</button>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-panel">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+        <span class="mono" style="font-size: 0.72rem; color: var(--accent-ice);">SEARCH ARCHIVE</span>
+        <button id="closeSearchBtn" style="color: #fff; font-size: 1.2rem; padding: 6px;">✕ ESC</button>
+      </div>
+      <input type="text" class="search-input-lg" id="overlaySearchInput" placeholder="Type hoodie, puffer, sherpa..." />
+      <div class="search-results-list" id="overlaySearchResults"></div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
